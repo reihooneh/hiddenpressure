@@ -132,7 +132,7 @@ function page(file) {
 <meta property="og:type" content="website">
 <meta property="og:title" content="${esc(meta.title)}">
 <meta property="og:description" content="${esc(meta.description)}">
-<meta property="og:image" content="https://github.com/reihooneh/hiddenpressure/raw/main/docs/og-preview.png">
+<meta property="og:image" content="https://raw.githubusercontent.com/reihooneh/hiddenpressure/main/docs/og-preview.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="627">
 <meta name="twitter:card" content="summary_large_image">

@@ -125,7 +125,7 @@ test('built pages have a strict CSP and no inline scripts or styles', () => {
     assert.doesNotMatch(html, /unsafe-inline|unsafe-eval/, f);
     assert.doesNotMatch(html, /<script(?![^>]*\bsrc=)[^>]*>/, `${f} has an inline script`);
     assert.doesNotMatch(html, /\sstyle=|<style/, `${f} has inline styles`);
-    assert.doesNotMatch(html, /https?:\/\/(?!github\.com\/reihooneh)/, `${f} loads something from another site`);
+    assert.doesNotMatch(html, /https?:\/\/(?!github\.com\/reihooneh|raw\.githubusercontent\.com\/reihooneh\/hiddenpressure\/main\/docs\/og-preview\.png)/, `${f} loads something from another site`);
   }
 });
 
